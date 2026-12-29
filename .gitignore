@@ -1,0 +1,48 @@
+# Dependencies and package-manager caches, at any depth
+node_modules/
+.pnpm-store/
+
+# Build output, generated clients, test coverage, and caches
+.next/
+dist/
+build/
+out/
+coverage/
+.nyc_output/
+.turbo/
+.cache/
+backend/src/generated/prisma/
+*.tsbuildinfo
+
+# Local environment and secret files; keep sanitized examples trackable
+.env*
+!.env.example
+!.env.*.example
+.aws/
+.ssh/
+.credentials/
+credentials
+credentials.json
+service-account*.json
+secrets.json
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+id_rsa*
+id_ed25519*
+
+# Local logs and temporary files
+*.log
+logs/
+.temp/
+.tmp/
+*.pid
+*.pid.lock
+
+# OS and editor-local files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
